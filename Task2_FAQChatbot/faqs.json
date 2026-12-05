@@ -1,0 +1,23 @@
+[
+  {"question": "How can I reset my password?", "answer": "Click 'Forgot Password' on the login page and follow the link sent to your email."},
+  {"question": "What are the working hours of the administration office?", "answer": "The office is open Monday to Friday, 8:30 AM to 4:30 PM."},
+  {"question": "How can I contact student support?", "answer": "You can email the support desk or visit the student affairs office."},
+  {"question": "Where is the library located?", "answer": "The library is on the second floor of the main building."},
+  {"question": "What are the library opening hours?", "answer": "The library is open Monday to Saturday, 8 AM to 6 PM."},
+  {"question": "How do I register for courses?", "answer": "Log in to the student portal and open the course registration page."},
+  {"question": "How can I check my exam results?", "answer": "Log in to the student portal and open the Results section."},
+  {"question": "How do I apply for a transcript?", "answer": "Submit a transcript request form at the examination office."},
+  {"question": "How can I pay my course fees?", "answer": "Fees can be paid at the finance office or through the bank."},
+  {"question": "What should I do if I miss an exam?", "answer": "Contact the examination office with a valid reason and medical or supporting documents."},
+  {"question": "How do I get my student ID card?", "answer": "Visit the student affairs office with your registration number and a passport photo."},
+  {"question": "Is there Wi-Fi on campus?", "answer": "Yes, students can connect using their student login credentials."},
+  {"question": "How can I join a student club?", "answer": "Contact the club coordinator or the student union to register."},
+  {"question": "How do I apply for an internship?", "answer": "Contact the career guidance unit or check the notice board for openings."},
+  {"question": "Where can I find my lecture timetable?", "answer": "The timetable is published on the student portal and the notice board."},
+  {"question": "How can I change my personal details?", "answer": "Submit a request to the registrar's office with supporting documents."},
+  {"question": "How do I request a leave of absence?", "answer": "Submit a leave request form to the academic coordinator."},
+  {"question": "Who do I contact for hostel accommodation?", "answer": "Contact the student affairs office for hostel availability."},
+  {"question": "How can I check my exam results?", "keywords": "marks grades score result GPA", "answer": "Log in to the student portal and open the Results section."},
+  {"question": "How can I pay my course fees?", "keywords": "payment money tuition fee bank installment", "answer": "Fees can be paid at the finance office or through the bank."},
+  {"question": "What are the working hours of the administration office?", "keywords": "open close timing time opening", "answer": "The office is open Monday to Friday, 8:30 AM to 4:30 PM."}
+]
